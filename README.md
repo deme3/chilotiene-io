@@ -34,9 +34,9 @@ I also took the opportunity to experiment with some modern web technologies. The
 
 ## More screenshots
 
-![](https://deme3.me/assets/img/chilotiene-detail.png)
-<img src="https://deme3.me/assets/img/chilotiene-card-anim.webp" width="49%" />
-<img src="https://deme3.me/assets/img/chilotiene-crosspage-trans.webp" width="49%" />
+![](https://deme3.me/img/chilotiene-detail.png)
+<img src="https://deme3.me/img/chilotiene-card-anim.webp" width="49%" />
+<img src="https://deme3.me/img/chilotiene-crosspage-trans.webp" width="49%" />
 
 ## Developing
 
