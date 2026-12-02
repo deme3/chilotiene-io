@@ -1,4 +1,4 @@
-<img align="right" src="https://deme3.me/assets/img/chilotiene.png" width="60%" />
+<img align="right" src="https://deme3.me/img/chilotiene.png" width="60%" />
 
 # chilotiene.io
  
